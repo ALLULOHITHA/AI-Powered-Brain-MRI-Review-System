@@ -1,0 +1,87 @@
+{
+  "dataset_root": "C:\\Users\\lohit\\OneDrive\\Desktop\\marshot.ai\\backend\\data\\Mars-Shot-X-Dataset-",
+  "total_files": 1200,
+  "extension_counts": {
+    ".jpg": 1200
+  },
+  "folder_file_counts": {
+    "Training\\glioma": 300,
+    "Training\\meningioma": 300,
+    "Training\\notumor": 300,
+    "Training\\pituitary": 300
+  },
+  "folder_extensions": {
+    "Training\\glioma": {
+      ".jpg": 300
+    },
+    "Training\\meningioma": {
+      ".jpg": 300
+    },
+    "Training\\notumor": {
+      ".jpg": 300
+    },
+    "Training\\pituitary": {
+      ".jpg": 300
+    }
+  },
+  "sample_paths_by_folder": {
+    "Training\\glioma": [
+      "Training/glioma/Tr-glTr_0000.jpg",
+      "Training/glioma/Tr-glTr_0005.jpg",
+      "Training/glioma/Tr-gl_0010.jpg",
+      "Training/glioma/Tr-gl_0013.jpg",
+      "Training/glioma/Tr-gl_0015.jpg"
+    ],
+    "Training\\meningioma": [
+      "Training/meningioma/Tr-meTr_0000.jpg",
+      "Training/meningioma/Tr-meTr_0005.jpg",
+      "Training/meningioma/Tr-me_0010.jpg",
+      "Training/meningioma/Tr-me_0013.jpg",
+      "Training/meningioma/Tr-me_0016.jpg"
+    ],
+    "Training\\notumor": [
+      "Training/notumor/Tr-noTr_0000.jpg",
+      "Training/notumor/Tr-noTr_0006.jpg",
+      "Training/notumor/Tr-no_0012.jpg",
+      "Training/notumor/Tr-no_0015.jpg",
+      "Training/notumor/Tr-no_0019.jpg"
+    ],
+    "Training\\pituitary": [
+      "Training/pituitary/Tr-piTr_0000.jpg",
+      "Training/pituitary/Tr-piTr_0005.jpg",
+      "Training/pituitary/Tr-pi_0011.jpg",
+      "Training/pituitary/Tr-pi_0014.jpg",
+      "Training/pituitary/Tr-pi_0017.jpg"
+    ]
+  },
+  "image_dimensions_top20": {
+    "512x512": 866,
+    "225x225": 51,
+    "630x630": 15,
+    "150x198": 11,
+    "201x251": 10,
+    "228x221": 9,
+    "201x250": 8,
+    "442x442": 7,
+    "236x236": 7,
+    "428x417": 7,
+    "232x217": 7,
+    "192x192": 7,
+    "215x234": 6,
+    "227x222": 6,
+    "218x231": 5,
+    "227x262": 5,
+    "350x350": 4,
+    "400x442": 4,
+    "380x530": 4,
+    "468x444": 4
+  },
+  "image_modes": {
+    "RGB": 657,
+    "L": 542,
+    "RGBA": 1
+  },
+  "corrupted_image_count": 0,
+  "corrupted_images": [],
+  "metadata_and_text_files": []
+}

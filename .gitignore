@@ -1,0 +1,55 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+backend/.env
+frontend/.env
+
+# Dataset & Uploads (do not commit medical datasets or user scans)
+backend/data/*
+!backend/data/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/private_uploads/*
+!backend/private_uploads/.gitkeep
+backend/*.db
+backend/*.db-journal
+backend/*.db-wal
+
+# Trained model weights & large binaries
+backend/trained_models/*.pt
+backend/trained_models/*.pth
+backend/trained_models/*.onnx
+backend/trained_models/*.h5
+backend/trained_models/*.pkl
+!backend/trained_models/.gitkeep
+
+# Runtime state & evaluation artifacts (keep scripts, ignore temp caches)
+backend/storage/*
+!backend/storage/.gitkeep
+backend/storage/dev_email_outbox/
+backend/storage/.dev_jwt_secret
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vite/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

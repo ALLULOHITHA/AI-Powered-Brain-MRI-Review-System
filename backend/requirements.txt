@@ -1,0 +1,34 @@
+# Backend Dependencies — Brain MRI Review Assistant v2
+# Core Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.6
+
+# Database, Authentication & Security
+SQLAlchemy>=1.4.46
+bcrypt>=4.0.0
+PyJWT>=2.8.0
+
+# AI / ML & Computer Vision
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.3.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+opencv-python-headless>=4.9.0
+
+# Medical Imaging & PDF Reports
+pydicom>=2.4.0
+nibabel>=5.2.0
+reportlab>=4.0.0
+
+# LLM Integration (text summaries & judge evaluation ONLY — never images)
+groq>=0.11.0
+
+# Testing
+pytest>=7.4.0
+requests>=2.31.0

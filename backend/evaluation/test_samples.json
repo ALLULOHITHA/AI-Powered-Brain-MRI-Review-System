@@ -1,0 +1,62 @@
+[
+  {
+    "sample_id": "test_1",
+    "relative_path": "Training/glioma/Tr-gl_0832.jpg",
+    "true_class": "glioma"
+  },
+  {
+    "sample_id": "test_2",
+    "relative_path": "Training/meningioma/Tr-me_1191.jpg",
+    "true_class": "meningioma"
+  },
+  {
+    "sample_id": "test_3",
+    "relative_path": "Training/notumor/Tr-no_1276.jpg",
+    "true_class": "notumor"
+  },
+  {
+    "sample_id": "test_4",
+    "relative_path": "Training/pituitary/Tr-pi_0641.jpg",
+    "true_class": "pituitary"
+  },
+  {
+    "sample_id": "test_5",
+    "relative_path": "Training/glioma/Tr-gl_0964.jpg",
+    "true_class": "glioma"
+  },
+  {
+    "sample_id": "test_6",
+    "relative_path": "Training/meningioma/Tr-me_1226.jpg",
+    "true_class": "meningioma"
+  },
+  {
+    "sample_id": "test_7",
+    "relative_path": "Training/notumor/Tr-no_0720.jpg",
+    "true_class": "notumor"
+  },
+  {
+    "sample_id": "test_8",
+    "relative_path": "Training/pituitary/Tr-pi_0623.jpg",
+    "true_class": "pituitary"
+  },
+  {
+    "sample_id": "test_9",
+    "relative_path": "Training/glioma/Tr-gl_0443.jpg",
+    "true_class": "glioma"
+  },
+  {
+    "sample_id": "test_10",
+    "relative_path": "Training/meningioma/Tr-me_0562.jpg",
+    "true_class": "meningioma"
+  },
+  {
+    "sample_id": "test_11",
+    "relative_path": "Training/notumor/Tr-no_1499.jpg",
+    "true_class": "notumor"
+  },
+  {
+    "sample_id": "test_12",
+    "relative_path": "Training/pituitary/Tr-pi_1121.jpg",
+    "true_class": "pituitary"
+  }
+]

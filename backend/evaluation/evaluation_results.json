@@ -1,0 +1,263 @@
+{
+  "architecture": "CUSTOM_CNN (trained from scratch)",
+  "backbone_key": "custom_cnn",
+  "input_size": "128x128",
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "negative_class": "notumor",
+  "trained_at": "2026-12-23T06:19:13.911946+00:00",
+  "training_seconds": 325.7,
+  "epochs": 14,
+  "dataset_info": {
+    "source_repo": "https://github.com/Sanvitha174/Mars-Shot-X-Dataset-",
+    "raw_total_images": 1200,
+    "unique_valid_images": 1193,
+    "duplicates_removed": 7,
+    "corrupted_images_skipped": 0,
+    "train_count": 835,
+    "val_count": 179,
+    "test_count": 179,
+    "class_counts": {
+      "glioma": 300,
+      "meningioma": 300,
+      "notumor": 294,
+      "pituitary": 299
+    },
+    "extensions": {
+      ".jpg": 1200
+    },
+    "image_modes": {
+      "RGB": 657,
+      "L": 542,
+      "RGBA": 1
+    },
+    "top_dimensions": {
+      "512x512": 866,
+      "225x225": 51,
+      "630x630": 15,
+      "150x198": 11,
+      "201x251": 10,
+      "228x221": 9,
+      "201x250": 8,
+      "442x442": 7,
+      "236x236": 7,
+      "428x417": 7
+    },
+    "has_patient_ids": false,
+    "split_strategy": "Deduplicated Stratified 70/15/15",
+    "split_note": "No patient or scan identifiers are present in the Mars-Shot-X repository filenames (e.g., Tr-glTr_0000.jpg). Exact duplicate images are removed via SHA-256 hashing before creating stratified train/validation/test splits.",
+    "supervision_note": "Dataset provides folder-level 2D JPG class labels (glioma, meningioma, notumor, pituitary) with no DICOM/NIfTI metadata, no patient IDs, and no volumetric slice-sequence annotations."
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9895,
+      "train_acc": 0.6096,
+      "val_loss": 1.1707,
+      "val_acc": 0.514
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7965,
+      "train_acc": 0.685,
+      "val_loss": 0.9212,
+      "val_acc": 0.6536
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7355,
+      "train_acc": 0.6958,
+      "val_loss": 0.6978,
+      "val_acc": 0.6704
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6859,
+      "train_acc": 0.7425,
+      "val_loss": 0.9094,
+      "val_acc": 0.6201
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6575,
+      "train_acc": 0.7413,
+      "val_loss": 0.6498,
+      "val_acc": 0.6927
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6188,
+      "train_acc": 0.7569,
+      "val_loss": 1.5814,
+      "val_acc": 0.4358
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6443,
+      "train_acc": 0.7461,
+      "val_loss": 0.5913,
+      "val_acc": 0.7318
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.581,
+      "train_acc": 0.806,
+      "val_loss": 0.6098,
+      "val_acc": 0.7598
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.5786,
+      "train_acc": 0.7569,
+      "val_loss": 1.2043,
+      "val_acc": 0.5475
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5415,
+      "train_acc": 0.8024,
+      "val_loss": 0.6373,
+      "val_acc": 0.7654
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.4932,
+      "train_acc": 0.818,
+      "val_loss": 0.5086,
+      "val_acc": 0.7933
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.488,
+      "train_acc": 0.8204,
+      "val_loss": 0.5262,
+      "val_acc": 0.7989
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.4779,
+      "train_acc": 0.818,
+      "val_loss": 0.5068,
+      "val_acc": 0.8045
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.4671,
+      "train_acc": 0.8311,
+      "val_loss": 0.5019,
+      "val_acc": 0.8045
+    }
+  ],
+  "test_metrics": {
+    "test_samples": 179,
+    "accuracy": 0.8715,
+    "precision": 0.876,
+    "recall": 0.8715,
+    "f1_score": 0.8725,
+    "averaging": "weighted (multi-class)",
+    "confusion_matrix": [
+      [
+        36,
+        9,
+        0,
+        0
+      ],
+      [
+        1,
+        39,
+        2,
+        3
+      ],
+      [
+        3,
+        0,
+        41,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        40
+      ]
+    ],
+    "per_class": {
+      "glioma": {
+        "precision": 0.8571,
+        "recall": 0.8,
+        "f1_score": 0.8276,
+        "support": 45
+      },
+      "meningioma": {
+        "precision": 0.7647,
+        "recall": 0.8667,
+        "f1_score": 0.8125,
+        "support": 45
+      },
+      "notumor": {
+        "precision": 0.9535,
+        "recall": 0.9318,
+        "f1_score": 0.9425,
+        "support": 44
+      },
+      "pituitary": {
+        "precision": 0.9302,
+        "recall": 0.8889,
+        "f1_score": 0.9091,
+        "support": 45
+      }
+    },
+    "false_positives": 3,
+    "false_negatives": 2,
+    "true_positives": 133,
+    "true_negatives": 41,
+    "binary_flagging_metrics": {
+      "definition": "Positive = any non-'notumor' class; Negative = 'notumor'",
+      "accuracy": 0.9721,
+      "precision": 0.9779,
+      "recall": 0.9852,
+      "f1_score": 0.9815,
+      "confusion_matrix": [
+        [
+          41,
+          3
+        ],
+        [
+          2,
+          133
+        ]
+      ],
+      "false_positives": 3,
+      "false_negatives": 2,
+      "true_positives": 133,
+      "true_negatives": 41
+    },
+    "test_loss": 0.4211
+  },
+  "overlap_verification": {
+    "method": "SHA-256 content hash comparison across all splits",
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "verified_no_exact_duplicates": true
+  },
+  "uncertainty_analysis": {
+    "uncertain_threshold": 0.65,
+    "threshold_methodology": "Predictions with top-class uncalibrated softmax score < 0.65 are marked 'Uncertain' and routed to human review. ALL test samples (including uncertain ones) remain included in reported accuracy, precision, recall, and F1.",
+    "test_samples_total": 179,
+    "potentially_abnormal_count": 91,
+    "uncertain_count": 49,
+    "not_flagged_count": 39,
+    "requires_human_review_count": 140,
+    "requires_human_review_pct": 78.21,
+    "uncertain_pct": 27.37,
+    "accuracy_including_uncertain": 0.8715,
+    "certain_subset_accuracy_info_only": 0.9538,
+    "certain_subset_count": 130
+  },
+  "metrics_disclaimer": "MRI classification metrics are measured on the unseen held-out test split of the public Mars-Shot-X 2D JPG dataset (no patient IDs). They are completely separate from LLM summary quality scores and do not represent clinical diagnostic validation."
+}

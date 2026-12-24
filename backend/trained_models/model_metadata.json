@@ -1,0 +1,18 @@
+{
+  "architecture": "custom_cnn",
+  "architecture_display": "CUSTOM_CNN (trained from scratch)",
+  "pretrained": false,
+  "image_size": 128,
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "negative_class": "notumor",
+  "supervision_note": "Dataset provides folder-level 2D JPG class labels (glioma, meningioma, notumor, pituitary) with no DICOM/NIfTI metadata, no patient IDs, and no volumetric slice-sequence annotations.",
+  "capability_note": "Model trained on 2D JPG images across 4 classes (glioma, meningioma, notumor, pituitary). For multi-slice scans (DICOM/NIfTI/ZIP), each extracted slice is classified independently in 2D; this is research triage assistance, not validated 3D volumetric diagnosis.",
+  "trained_at": "2026-12-23T06:19:13.911946+00:00",
+  "best_val_accuracy": 0.8045,
+  "test_accuracy": 0.8715
+}
